@@ -7,3 +7,5 @@
 
 /* Border-free editorial layout */
 header,footer,section,article,.judge-card,.score-table,.score-table th,.score-table td,.notice,.reel-embed,.reel-embed blockquote{border:0!important;box-shadow:none!important}hr{display:none!important}.notice{padding-left:0}.judge-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:0;background:transparent;align-items:center}.judge-card figure{max-width:520px;width:100%}.judge-card figure img{width:100%;height:auto;object-fit:contain}.score-table thead,.score-table tfoot{background:transparent}.champion-portrait,.article .champion-portrait{max-width:320px;width:100%}.champion-portrait img{width:100%;height:auto;object-fit:contain}.section{margin-top:36px;padding-top:0}@media(max-width:650px){.judge-card{grid-template-columns:1fr}.judge-card figure{max-width:100%}}
+
+.champion-quote{margin:20px 0 24px;padding:0;border:0!important}.champion-quote p{font:italic clamp(1.3rem,2.7vw,1.85rem)/1.4 Georgia,serif;margin:0 0 8px}.champion-quote cite{font-size:.85rem;font-style:normal;color:#52655e}
